@@ -21,3 +21,7 @@ variable "subnet_id" {
 variable "nsg_id" {
   type = string
 }
+
+variable "ssh_public_key" {
+  type = string
+}

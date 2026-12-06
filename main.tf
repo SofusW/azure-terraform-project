@@ -34,6 +34,7 @@ module "compute" {
   admin_username      = var.admin_username
   subnet_id           = module.network.subnet_id
   nsg_id              = module.network.nsg_id
+  ssh_public_key      = var.ssh_public_key
 }
 
 module "database" {
